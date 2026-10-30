@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling>=1.26,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "forklab"
+version = "0.1.0"
+description = "Read-only GitHub code fork analysis and implementation drafts"
+requires-python = ">=3.11"
+dependencies = ["PyYAML>=6,<7", "rank-bm25>=0.2.2,<0.3", "numpy>=1.26,<3"]
+
+[project.optional-dependencies]
+dense = ["sentence-transformers>=5,<6"]
+
+[project.scripts]
+forklab = "forklab.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "pytest-cov>=6,<8", "ruff>=0.9,<1", "mypy>=1.14,<2", "types-PyYAML>=6,<7"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["network: opt-in public GitHub integration", "model: actual locally provisioned Dense model"]
+addopts = "-m 'not network and not model'"
+
+[[tool.mypy.overrides]]
+module = ["rank_bm25", "sentence_transformers.*"]
+ignore_missing_imports = true

@@ -1,0 +1,10 @@
+schema_version: 1
+experiment_id: EXP-001
+dataset: sample_ir
+retriever: bm25
+seed: 42
+metrics: [ndcg@10, recall@100]
+parameters:
+  k1: 1.5
+  b: 0.75
+  epsilon: 0.25

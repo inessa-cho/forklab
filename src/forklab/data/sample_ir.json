@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "description": "ForkLab synthetic English IR fixture; functional verification only, not a research benchmark.",
+  "documents": [
+    {
+      "doc_id": "D01",
+      "text": "Python lists support append and remove operations."
+    },
+    {
+      "doc_id": "D02",
+      "text": "Python dictionaries map keys to values."
+    },
+    {
+      "doc_id": "D03",
+      "text": "A cat is a small domesticated feline pet."
+    },
+    {
+      "doc_id": "D04",
+      "text": "Dogs are loyal pets that enjoy walking."
+    },
+    {
+      "doc_id": "D05",
+      "text": "Solar panels convert sunlight into electrical energy."
+    },
+    {
+      "doc_id": "D06",
+      "text": "Wind turbines generate renewable electrical power."
+    },
+    {
+      "doc_id": "D07",
+      "text": "BM25 ranks documents using term frequencies and document length."
+    },
+    {
+      "doc_id": "D08",
+      "text": "Dense retrieval uses vector embeddings for semantic search."
+    },
+    {
+      "doc_id": "D09",
+      "text": "Hybrid retrieval combines keyword search and dense vector rankings."
+    },
+    {
+      "doc_id": "D10",
+      "text": "Bread baking requires flour water yeast and heat."
+    },
+    {
+      "doc_id": "D11",
+      "text": "Pasta is cooked in boiling water."
+    },
+    {
+      "doc_id": "D12",
+      "text": "Rain forms when water droplets condense in clouds."
+    }
+  ],
+  "queries": [
+    {
+      "query_id": "Q01",
+      "text": "python list append"
+    },
+    {
+      "query_id": "Q02",
+      "text": "feline household animal"
+    },
+    {
+      "query_id": "Q03",
+      "text": "renewable electricity sunlight"
+    },
+    {
+      "query_id": "Q04",
+      "text": "combine lexical and semantic retrieval"
+    }
+  ],
+  "qrels": [
+    {
+      "query_id": "Q01",
+      "doc_id": "D01",
+      "relevance": 3
+    },
+    {
+      "query_id": "Q01",
+      "doc_id": "D02",
+      "relevance": 1
+    },
+    {
+      "query_id": "Q02",
+      "doc_id": "D03",
+      "relevance": 3
+    },
+    {
+      "query_id": "Q02",
+      "doc_id": "D04",
+      "relevance": 1
+    },
+    {
+      "query_id": "Q03",
+      "doc_id": "D05",
+      "relevance": 3
+    },
+    {
+      "query_id": "Q03",
+      "doc_id": "D06",
+      "relevance": 2
+    },
+    {
+      "query_id": "Q04",
+      "doc_id": "D09",
+      "relevance": 3
+    },
+    {
+      "query_id": "Q04",
+      "doc_id": "D08",
+      "relevance": 2
+    },
+    {
+      "query_id": "Q04",
+      "doc_id": "D07",
+      "relevance": 1
+    }
+  ]
+}
