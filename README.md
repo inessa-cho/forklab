@@ -17,7 +17,7 @@ uv sync --locked --cache-dir work/uv-cache
 .venv/bin/forklab --help
 ```
 
-저장소는 Private이므로 접근 권한이 필요합니다. 기본 설치에는 PyYAML·rank-bm25·NumPy와 개발 도구가 포함되며 모델은 다운로드하지 않습니다. 선택 Dense 설치 및 모델 준비는 [모델 안내](docs/MODEL_SETUP.md)를 따르세요.
+기본 설치에는 PyYAML·rank-bm25·NumPy와 개발 도구가 포함되며 모델은 다운로드하지 않습니다. 선택 Dense 설치 및 모델 준비는 [모델 안내](docs/MODEL_SETUP.md)를 따르세요.
 
 ## Code Fork Analyzer
 
@@ -78,6 +78,6 @@ FORKLAB_NETWORK_TEST=1 .venv/bin/pytest -m network
 - 기본 데이터는 영어 문서 12개·질의 4개의 **합성 기능 검증 fixture**입니다. 연구 벤치마크가 아니며, 전체 문서를 반환하면 Recall@100은 항상 1입니다. 점수를 일반 검색 성능으로 홍보하지 않습니다.
 - 시간은 실행 구간, 메모리는 프로세스 peak RSS입니다. 대규모 데이터·동시 실행 큐·강제 종료 복구는 지원하지 않습니다.
 - 모델 가중치·실험 결과·개인 환경·macOS 개인 런처는 저장소에 포함하지 않습니다.
-- ForkLab 자체는 현재 권리 유보 상태입니다([LICENSE](LICENSE)). 공개 재사용 라이선스는 아직 지정하지 않았습니다. 모델·의존성은 각자의 라이선스가 적용됩니다([출처](docs/SOURCES.md)).
+- ForkLab 소스는 [MIT License](LICENSE)로 배포합니다. 모델·의존성은 각자의 라이선스가 적용됩니다([출처](docs/SOURCES.md)).
 
 자세한 [한국어 사용 가이드](docs/USER_GUIDE_KO.md), [구조](docs/ARCHITECTURE.md), [모델 준비](docs/MODEL_SETUP.md)를 참고하세요.
